@@ -93,7 +93,7 @@ pluggy==1.6.0
 prometheus_client==0.23.1
 prompt_toolkit==3.0.52
 proto-plus==1.26.1
-protobuf==5.29.5
+protobuf==5.29.6
 psutil==7.1.0
 pure_eval==0.2.3
 pyasn1==0.6.5
