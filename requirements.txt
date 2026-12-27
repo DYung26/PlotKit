@@ -86,7 +86,7 @@ packaging==25.0
 pandas==2.3.3
 pandocfilters==1.5.1
 parso==0.8.5
-pillow==11.3.0
+pillow==12.3.0
 platformdirs==4.5.0
 -e git+https://github.com/DYung26/PlotKit@b5889036ba82bb3cc8c8e50dca1b8238e8bff8f5#egg=plotsense
 pluggy==1.6.0
